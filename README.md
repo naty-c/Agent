@@ -58,8 +58,8 @@ Steps:
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/yourusername/AGENT.git
-   cd AGENT
+   git clone https://github.com/naty-c/Agent.git
+   cd Agent
    ```
 
 2. Install dependencies:
@@ -67,12 +67,8 @@ Steps:
    pip install -r requirements.txt
    ```
 
-3. Configure your `.env` file:
-   ```txt
-   TRELLO_API_KEY=your_api_key
-   TRELLO_API_SECRET=your_api_secret
-   TRELLO_TOKEN=your_token
-   ```
+3. Configure your `.env` file. 
+
    There is an `.env.example` ready for you. Feel free to use!
 
 4. Run the agent:
