@@ -1,0 +1,19 @@
+# Hide credentials
+.env
+
+# Hide temporary Python files
+__pycache__/
+*.pyc
+
+# Hide virtual environment
+venv/
+
+# Hide macOS files
+.DS_Store
+
+# Hide DIO Lab
+.lab-dio/
+
+# Hide artifacts from ADK
+.adk/artifacts/
+agenttaskmanager/.adk/
